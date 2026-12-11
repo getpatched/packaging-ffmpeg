@@ -1,5 +1,7 @@
 # FFmpeg multimedia tools packaging
 
-This recipe rebuilds the Debian Trixie amd64 source package `ffmpeg` at `7:7.1.5-0+deb13u1` without downstream patches.
+This recipe rebuilds the Debian Trixie amd64 source package `ffmpeg` at `7:7.1.6-0+deb13u1` without downstream patches.
 
 Package CI builds the recipe, verifies a signed APT install, runs an installed-package smoke test, and compares advisory scan results for the distro package and rebuild.
+
+The [Debian main snapshot](https://snapshot-fastly.debian.org/archive/debian/20261211T144208Z/) pins main and updates dependencies. The [Debian security snapshot](https://snapshot-fastly.debian.org/archive/debian-security/20261211T175413Z/) pins the source, vendor binaries, and security dependencies. CI retains verified source and toolchain reports. These builds are for CI testing only.
